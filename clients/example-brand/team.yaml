@@ -1,0 +1,22 @@
+# Who hears about what (core/alwayson/routing.py). Made-up people for the demo brand.
+# Preview: python -m core.alwayson.routing clients/example-brand
+# Nothing is sent from this file: it only decides who should get each item, when, and on which channel.
+team:
+  - name: Owner
+    role: owner
+    gets: [all]            # the owner keeps the whole picture
+    channel: email
+  - name: Riya
+    role: media buyer
+    gets: [ads, data]
+    channel: whatsapp
+    urgent: now            # P0 items in her areas go to her at once
+  - name: Kabir
+    role: designer
+    gets: [creative]
+    channel: slack
+  - name: Meera
+    role: operations
+    gets: [stock]
+    channel: email
+    urgent: now
